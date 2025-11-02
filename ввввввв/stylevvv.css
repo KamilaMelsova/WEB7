@@ -1,0 +1,100 @@
+body{
+    background: #ffc9e7;
+    font-family: Verdana, Geneva; 
+    padding: 20px;
+    transition: background 0.3s ease;
+}
+.container{ 
+    max-width: 900px; 
+    margin: 0 auto; 
+}
+.box{
+    width: 200px; 
+    height: 120px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    border: 2px solid #444; 
+    margin-bottom: 10px; 
+    background: #ff80ab;
+    color: white;
+}
+.block{
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #f5bdd6;
+    background: #fff5fb;
+    margin-bottom: 15px;
+}
+button{
+    background: #ff80ab;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+    margin-right: 5px;
+}
+button:hover{
+    background: #ec407a;
+}
+ul{
+    padding-left: 20px;
+}
+.todo-item{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #ffe3ef;
+    padding: 6px 8px;
+    border-radius: 6px;
+    margin-bottom: 4px;
+}
+.todo-item button{ 
+    margin-left: auto;
+}
+input{
+    padding: 8px;
+    border: 2px solid #f8c5da;
+    border-radius: 6px;
+    margin-bottom: 6px;
+}
+.error{
+    color: #b00020;
+    font-size: 0.95rem;
+}
+h1{margin-top:0}
+.thumbs img{
+    width:80px;
+    height:60px;
+    object-fit:cover;
+    margin-right:6px;
+    cursor:pointer;
+    display:inline-block
+}
+.gallery-large{
+    width:100%;
+    max-width:400px;
+    height:250px;
+    object-fit:cover;
+    border:1px solid #ccc;
+    display:block
+}
+.accordion .header{
+    cursor:pointer;
+    padding:8px;
+    background:#f1f1f1;
+    border-radius:4px
+    ;margin-bottom:6px
+}
+.accordion .content{
+    padding:8px
+}
+.square-wrap{
+    height:160px
+}
+.demo{
+    max-width:100%
+}
